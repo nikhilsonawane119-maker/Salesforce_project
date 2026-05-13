@@ -1,0 +1,14 @@
+/* This targets the button choices inside the bot */
+.embeddedServiceLiveAgentStateChatMenuElement .chasitorControls .uiButton {
+    background-color: #0064b5 !important; 
+    border: 1px solid #004a87 !important;
+    border-radius: 4px !important;
+    color: #FFFFFF !important;
+    padding: 10px !important;
+    margin: 5px 0 !important;
+    width: 100% !important;
+}
+
+.embeddedServiceLiveAgentStateChatMenuElement .chasitorControls .uiButton:hover {
+    background-color: #004a87 !important;
+}

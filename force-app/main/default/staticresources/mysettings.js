@@ -1,0 +1,1 @@
+embedded_svc.settings.externalStyles = ['botStyles'];

@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Account List View">
+        
+        <!-- Search Box -->
+        <div class="slds-p-around_medium">
+            <lightning-input 
+                type="text"
+                label="Search Account"
+                value={searchKey}
+                onchange={handleSearch}>
+            </lightning-input>
+        </div>
+
+        <!-- Data Table -->
+        <lightning-datatable
+            key-field="Id"
+            data={accounts}
+            columns={columns}
+            onrowaction={handleRowAction}>
+        </lightning-datatable>
+
+    </lightning-card>
+</template>
